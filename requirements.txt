@@ -1,0 +1,11 @@
+# scoring, dataset and charts (no GPU needed)
+pillow
+numpy
+cairosvg
+# reading pages with Patram 1.5 (GPU)
+torch
+transformers==4.57.6
+accelerate
+einops
+huggingface_hub
+datasets

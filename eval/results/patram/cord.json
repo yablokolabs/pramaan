@@ -1,0 +1,23 @@
+{
+ "benchmark": "CORD v2 test, receipts 0-99",
+ "json_pass": "raw re-read",
+ "receipts": {
+  "dev": 45,
+  "test": 55
+ },
+ "threshold": -4.833,
+ "dev_target_error": 0.02,
+ "test": {
+  "t": -4.833,
+  "n": 255,
+  "accepted": 196,
+  "coverage": 0.7686274509803922,
+  "accepted_errors": 6,
+  "accepted_error_rate": 0.030612244897959183
+ },
+ "baseline_test": {
+  "coverage": 1.0,
+  "accepted_error_rate": 0.06274509803921569,
+  "n": 255
+ }
+}

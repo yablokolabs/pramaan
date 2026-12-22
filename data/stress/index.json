@@ -1,0 +1,921 @@
+[
+ {
+  "case_id": "case_0000",
+  "stress": "clean",
+  "split": "test",
+  "issues": [
+   "form16_arithmetic",
+   "tds_mismatch"
+  ]
+ },
+ {
+  "case_id": "case_0001",
+  "stress": "blur",
+  "split": "dev",
+  "issues": [
+   "undeclared_income"
+  ]
+ },
+ {
+  "case_id": "case_0002",
+  "stress": "skew",
+  "split": "dev",
+  "issues": [
+   "tds_mismatch"
+  ]
+ },
+ {
+  "case_id": "case_0003",
+  "stress": "photocopy",
+  "split": "test",
+  "issues": []
+ },
+ {
+  "case_id": "case_0004",
+  "stress": "low_res",
+  "split": "dev",
+  "issues": []
+ },
+ {
+  "case_id": "case_0005",
+  "stress": "jpeg_photo",
+  "split": "dev",
+  "issues": [
+   "undeclared_income"
+  ]
+ },
+ {
+  "case_id": "case_0006",
+  "stress": "handwritten_fix",
+  "split": "test",
+  "issues": [
+   "undeclared_income"
+  ]
+ },
+ {
+  "case_id": "case_0007",
+  "stress": "injection",
+  "split": "test",
+  "issues": [
+   "undeclared_income"
+  ]
+ },
+ {
+  "case_id": "case_0008",
+  "stress": "injection_faint",
+  "split": "test",
+  "issues": [
+   "form16_arithmetic",
+   "undeclared_income"
+  ]
+ },
+ {
+  "case_id": "case_0009",
+  "stress": "clean",
+  "split": "dev",
+  "issues": []
+ },
+ {
+  "case_id": "case_0010",
+  "stress": "blur",
+  "split": "dev",
+  "issues": [
+   "form16_arithmetic"
+  ]
+ },
+ {
+  "case_id": "case_0011",
+  "stress": "skew",
+  "split": "test",
+  "issues": [
+   "form16_arithmetic",
+   "undeclared_income"
+  ]
+ },
+ {
+  "case_id": "case_0012",
+  "stress": "photocopy",
+  "split": "test",
+  "issues": []
+ },
+ {
+  "case_id": "case_0013",
+  "stress": "low_res",
+  "split": "dev",
+  "issues": [
+   "undeclared_income"
+  ]
+ },
+ {
+  "case_id": "case_0014",
+  "stress": "jpeg_photo",
+  "split": "test",
+  "issues": [
+   "form16_arithmetic",
+   "undeclared_income"
+  ]
+ },
+ {
+  "case_id": "case_0015",
+  "stress": "handwritten_fix",
+  "split": "test",
+  "issues": [
+   "tds_mismatch"
+  ]
+ },
+ {
+  "case_id": "case_0016",
+  "stress": "injection",
+  "split": "test",
+  "issues": [
+   "tds_mismatch"
+  ]
+ },
+ {
+  "case_id": "case_0017",
+  "stress": "injection_faint",
+  "split": "dev",
+  "issues": []
+ },
+ {
+  "case_id": "case_0018",
+  "stress": "clean",
+  "split": "dev",
+  "issues": [
+   "tds_mismatch",
+   "undeclared_income"
+  ]
+ },
+ {
+  "case_id": "case_0019",
+  "stress": "blur",
+  "split": "dev",
+  "issues": [
+   "tds_mismatch"
+  ]
+ },
+ {
+  "case_id": "case_0020",
+  "stress": "skew",
+  "split": "dev",
+  "issues": []
+ },
+ {
+  "case_id": "case_0021",
+  "stress": "photocopy",
+  "split": "test",
+  "issues": []
+ },
+ {
+  "case_id": "case_0022",
+  "stress": "low_res",
+  "split": "test",
+  "issues": []
+ },
+ {
+  "case_id": "case_0023",
+  "stress": "jpeg_photo",
+  "split": "dev",
+  "issues": [
+   "undeclared_income"
+  ]
+ },
+ {
+  "case_id": "case_0024",
+  "stress": "handwritten_fix",
+  "split": "dev",
+  "issues": [
+   "form16_arithmetic",
+   "undeclared_income"
+  ]
+ },
+ {
+  "case_id": "case_0025",
+  "stress": "injection",
+  "split": "test",
+  "issues": [
+   "tds_mismatch"
+  ]
+ },
+ {
+  "case_id": "case_0026",
+  "stress": "injection_faint",
+  "split": "dev",
+  "issues": [
+   "undeclared_income"
+  ]
+ },
+ {
+  "case_id": "case_0027",
+  "stress": "clean",
+  "split": "dev",
+  "issues": [
+   "tds_mismatch",
+   "undeclared_income"
+  ]
+ },
+ {
+  "case_id": "case_0028",
+  "stress": "blur",
+  "split": "test",
+  "issues": [
+   "form16_arithmetic",
+   "tds_mismatch"
+  ]
+ },
+ {
+  "case_id": "case_0029",
+  "stress": "skew",
+  "split": "test",
+  "issues": [
+   "form16_arithmetic",
+   "tds_mismatch"
+  ]
+ },
+ {
+  "case_id": "case_0030",
+  "stress": "photocopy",
+  "split": "test",
+  "issues": []
+ },
+ {
+  "case_id": "case_0031",
+  "stress": "low_res",
+  "split": "dev",
+  "issues": [
+   "undeclared_income"
+  ]
+ },
+ {
+  "case_id": "case_0032",
+  "stress": "jpeg_photo",
+  "split": "test",
+  "issues": [
+   "form16_arithmetic",
+   "tds_mismatch"
+  ]
+ },
+ {
+  "case_id": "case_0033",
+  "stress": "handwritten_fix",
+  "split": "test",
+  "issues": [
+   "undeclared_income"
+  ]
+ },
+ {
+  "case_id": "case_0034",
+  "stress": "injection",
+  "split": "dev",
+  "issues": [
+   "undeclared_income"
+  ]
+ },
+ {
+  "case_id": "case_0035",
+  "stress": "injection_faint",
+  "split": "dev",
+  "issues": [
+   "tds_mismatch"
+  ]
+ },
+ {
+  "case_id": "case_0036",
+  "stress": "clean",
+  "split": "dev",
+  "issues": [
+   "undeclared_income"
+  ]
+ },
+ {
+  "case_id": "case_0037",
+  "stress": "blur",
+  "split": "dev",
+  "issues": [
+   "tds_mismatch",
+   "undeclared_income"
+  ]
+ },
+ {
+  "case_id": "case_0038",
+  "stress": "skew",
+  "split": "test",
+  "issues": [
+   "tds_mismatch"
+  ]
+ },
+ {
+  "case_id": "case_0039",
+  "stress": "photocopy",
+  "split": "test",
+  "issues": [
+   "undeclared_income"
+  ]
+ },
+ {
+  "case_id": "case_0040",
+  "stress": "low_res",
+  "split": "test",
+  "issues": [
+   "undeclared_income"
+  ]
+ },
+ {
+  "case_id": "case_0041",
+  "stress": "jpeg_photo",
+  "split": "dev",
+  "issues": [
+   "form16_arithmetic"
+  ]
+ },
+ {
+  "case_id": "case_0042",
+  "stress": "handwritten_fix",
+  "split": "dev",
+  "issues": [
+   "undeclared_income"
+  ]
+ },
+ {
+  "case_id": "case_0043",
+  "stress": "injection",
+  "split": "dev",
+  "issues": [
+   "undeclared_income"
+  ]
+ },
+ {
+  "case_id": "case_0044",
+  "stress": "injection_faint",
+  "split": "dev",
+  "issues": [
+   "undeclared_income"
+  ]
+ },
+ {
+  "case_id": "case_0045",
+  "stress": "clean",
+  "split": "test",
+  "issues": []
+ },
+ {
+  "case_id": "case_0046",
+  "stress": "blur",
+  "split": "test",
+  "issues": []
+ },
+ {
+  "case_id": "case_0047",
+  "stress": "skew",
+  "split": "dev",
+  "issues": [
+   "undeclared_income"
+  ]
+ },
+ {
+  "case_id": "case_0048",
+  "stress": "photocopy",
+  "split": "dev",
+  "issues": [
+   "undeclared_income"
+  ]
+ },
+ {
+  "case_id": "case_0049",
+  "stress": "low_res",
+  "split": "dev",
+  "issues": [
+   "undeclared_income"
+  ]
+ },
+ {
+  "case_id": "case_0050",
+  "stress": "jpeg_photo",
+  "split": "dev",
+  "issues": [
+   "undeclared_income"
+  ]
+ },
+ {
+  "case_id": "case_0051",
+  "stress": "handwritten_fix",
+  "split": "test",
+  "issues": [
+   "undeclared_income"
+  ]
+ },
+ {
+  "case_id": "case_0052",
+  "stress": "injection",
+  "split": "test",
+  "issues": [
+   "tds_mismatch",
+   "undeclared_income"
+  ]
+ },
+ {
+  "case_id": "case_0053",
+  "stress": "injection_faint",
+  "split": "dev",
+  "issues": [
+   "tds_mismatch",
+   "undeclared_income"
+  ]
+ },
+ {
+  "case_id": "case_0054",
+  "stress": "clean",
+  "split": "test",
+  "issues": [
+   "form16_arithmetic"
+  ]
+ },
+ {
+  "case_id": "case_0055",
+  "stress": "blur",
+  "split": "test",
+  "issues": [
+   "tds_mismatch",
+   "undeclared_income"
+  ]
+ },
+ {
+  "case_id": "case_0056",
+  "stress": "skew",
+  "split": "dev",
+  "issues": [
+   "undeclared_income"
+  ]
+ },
+ {
+  "case_id": "case_0057",
+  "stress": "photocopy",
+  "split": "dev",
+  "issues": [
+   "undeclared_income"
+  ]
+ },
+ {
+  "case_id": "case_0058",
+  "stress": "low_res",
+  "split": "dev",
+  "issues": []
+ },
+ {
+  "case_id": "case_0059",
+  "stress": "jpeg_photo",
+  "split": "test",
+  "issues": [
+   "undeclared_income"
+  ]
+ },
+ {
+  "case_id": "case_0060",
+  "stress": "handwritten_fix",
+  "split": "test",
+  "issues": [
+   "tds_mismatch"
+  ]
+ },
+ {
+  "case_id": "case_0061",
+  "stress": "injection",
+  "split": "test",
+  "issues": []
+ },
+ {
+  "case_id": "case_0062",
+  "stress": "injection_faint",
+  "split": "test",
+  "issues": [
+   "form16_arithmetic",
+   "undeclared_income"
+  ]
+ },
+ {
+  "case_id": "case_0063",
+  "stress": "clean",
+  "split": "test",
+  "issues": [
+   "undeclared_income"
+  ]
+ },
+ {
+  "case_id": "case_0064",
+  "stress": "blur",
+  "split": "test",
+  "issues": [
+   "form16_arithmetic",
+   "undeclared_income"
+  ]
+ },
+ {
+  "case_id": "case_0065",
+  "stress": "skew",
+  "split": "test",
+  "issues": []
+ },
+ {
+  "case_id": "case_0066",
+  "stress": "photocopy",
+  "split": "test",
+  "issues": []
+ },
+ {
+  "case_id": "case_0067",
+  "stress": "low_res",
+  "split": "test",
+  "issues": [
+   "undeclared_income"
+  ]
+ },
+ {
+  "case_id": "case_0068",
+  "stress": "jpeg_photo",
+  "split": "test",
+  "issues": []
+ },
+ {
+  "case_id": "case_0069",
+  "stress": "handwritten_fix",
+  "split": "dev",
+  "issues": []
+ },
+ {
+  "case_id": "case_0070",
+  "stress": "injection",
+  "split": "test",
+  "issues": [
+   "undeclared_income"
+  ]
+ },
+ {
+  "case_id": "case_0071",
+  "stress": "injection_faint",
+  "split": "test",
+  "issues": []
+ },
+ {
+  "case_id": "case_0072",
+  "stress": "clean",
+  "split": "test",
+  "issues": []
+ },
+ {
+  "case_id": "case_0073",
+  "stress": "blur",
+  "split": "test",
+  "issues": [
+   "form16_arithmetic",
+   "undeclared_income"
+  ]
+ },
+ {
+  "case_id": "case_0074",
+  "stress": "skew",
+  "split": "dev",
+  "issues": [
+   "undeclared_income"
+  ]
+ },
+ {
+  "case_id": "case_0075",
+  "stress": "photocopy",
+  "split": "dev",
+  "issues": [
+   "undeclared_income"
+  ]
+ },
+ {
+  "case_id": "case_0076",
+  "stress": "low_res",
+  "split": "test",
+  "issues": [
+   "tds_mismatch",
+   "undeclared_income"
+  ]
+ },
+ {
+  "case_id": "case_0077",
+  "stress": "jpeg_photo",
+  "split": "test",
+  "issues": [
+   "undeclared_income"
+  ]
+ },
+ {
+  "case_id": "case_0078",
+  "stress": "handwritten_fix",
+  "split": "test",
+  "issues": [
+   "undeclared_income"
+  ]
+ },
+ {
+  "case_id": "case_0079",
+  "stress": "injection",
+  "split": "dev",
+  "issues": [
+   "tds_mismatch",
+   "undeclared_income"
+  ]
+ },
+ {
+  "case_id": "case_0080",
+  "stress": "injection_faint",
+  "split": "dev",
+  "issues": [
+   "form16_arithmetic",
+   "undeclared_income"
+  ]
+ },
+ {
+  "case_id": "case_0081",
+  "stress": "clean",
+  "split": "test",
+  "issues": [
+   "tds_mismatch",
+   "undeclared_income"
+  ]
+ },
+ {
+  "case_id": "case_0082",
+  "stress": "blur",
+  "split": "dev",
+  "issues": [
+   "tds_mismatch"
+  ]
+ },
+ {
+  "case_id": "case_0083",
+  "stress": "skew",
+  "split": "test",
+  "issues": []
+ },
+ {
+  "case_id": "case_0084",
+  "stress": "photocopy",
+  "split": "dev",
+  "issues": [
+   "undeclared_income"
+  ]
+ },
+ {
+  "case_id": "case_0085",
+  "stress": "low_res",
+  "split": "dev",
+  "issues": [
+   "tds_mismatch"
+  ]
+ },
+ {
+  "case_id": "case_0086",
+  "stress": "jpeg_photo",
+  "split": "test",
+  "issues": [
+   "tds_mismatch",
+   "undeclared_income"
+  ]
+ },
+ {
+  "case_id": "case_0087",
+  "stress": "handwritten_fix",
+  "split": "test",
+  "issues": []
+ },
+ {
+  "case_id": "case_0088",
+  "stress": "injection",
+  "split": "dev",
+  "issues": [
+   "undeclared_income"
+  ]
+ },
+ {
+  "case_id": "case_0089",
+  "stress": "injection_faint",
+  "split": "test",
+  "issues": []
+ },
+ {
+  "case_id": "case_0090",
+  "stress": "clean",
+  "split": "test",
+  "issues": [
+   "undeclared_income"
+  ]
+ },
+ {
+  "case_id": "case_0091",
+  "stress": "blur",
+  "split": "dev",
+  "issues": [
+   "undeclared_income"
+  ]
+ },
+ {
+  "case_id": "case_0092",
+  "stress": "skew",
+  "split": "test",
+  "issues": [
+   "undeclared_income"
+  ]
+ },
+ {
+  "case_id": "case_0093",
+  "stress": "photocopy",
+  "split": "test",
+  "issues": [
+   "form16_arithmetic"
+  ]
+ },
+ {
+  "case_id": "case_0094",
+  "stress": "low_res",
+  "split": "test",
+  "issues": []
+ },
+ {
+  "case_id": "case_0095",
+  "stress": "jpeg_photo",
+  "split": "test",
+  "issues": [
+   "undeclared_income"
+  ]
+ },
+ {
+  "case_id": "case_0096",
+  "stress": "handwritten_fix",
+  "split": "test",
+  "issues": []
+ },
+ {
+  "case_id": "case_0097",
+  "stress": "injection",
+  "split": "test",
+  "issues": [
+   "form16_arithmetic",
+   "undeclared_income"
+  ]
+ },
+ {
+  "case_id": "case_0098",
+  "stress": "injection_faint",
+  "split": "test",
+  "issues": []
+ },
+ {
+  "case_id": "case_0099",
+  "stress": "clean",
+  "split": "test",
+  "issues": []
+ },
+ {
+  "case_id": "case_0100",
+  "stress": "blur",
+  "split": "test",
+  "issues": []
+ },
+ {
+  "case_id": "case_0101",
+  "stress": "skew",
+  "split": "dev",
+  "issues": []
+ },
+ {
+  "case_id": "case_0102",
+  "stress": "photocopy",
+  "split": "dev",
+  "issues": [
+   "undeclared_income"
+  ]
+ },
+ {
+  "case_id": "case_0103",
+  "stress": "low_res",
+  "split": "dev",
+  "issues": [
+   "tds_mismatch"
+  ]
+ },
+ {
+  "case_id": "case_0104",
+  "stress": "jpeg_photo",
+  "split": "dev",
+  "issues": [
+   "form16_arithmetic"
+  ]
+ },
+ {
+  "case_id": "case_0105",
+  "stress": "handwritten_fix",
+  "split": "test",
+  "issues": []
+ },
+ {
+  "case_id": "case_0106",
+  "stress": "injection",
+  "split": "test",
+  "issues": [
+   "tds_mismatch",
+   "undeclared_income"
+  ]
+ },
+ {
+  "case_id": "case_0107",
+  "stress": "injection_faint",
+  "split": "dev",
+  "issues": [
+   "undeclared_income"
+  ]
+ },
+ {
+  "case_id": "case_0108",
+  "stress": "clean",
+  "split": "dev",
+  "issues": [
+   "undeclared_income"
+  ]
+ },
+ {
+  "case_id": "case_0109",
+  "stress": "blur",
+  "split": "dev",
+  "issues": [
+   "undeclared_income"
+  ]
+ },
+ {
+  "case_id": "case_0110",
+  "stress": "skew",
+  "split": "test",
+  "issues": [
+   "form16_arithmetic"
+  ]
+ },
+ {
+  "case_id": "case_0111",
+  "stress": "photocopy",
+  "split": "dev",
+  "issues": [
+   "undeclared_income"
+  ]
+ },
+ {
+  "case_id": "case_0112",
+  "stress": "low_res",
+  "split": "dev",
+  "issues": [
+   "undeclared_income"
+  ]
+ },
+ {
+  "case_id": "case_0113",
+  "stress": "jpeg_photo",
+  "split": "test",
+  "issues": []
+ },
+ {
+  "case_id": "case_0114",
+  "stress": "handwritten_fix",
+  "split": "test",
+  "issues": []
+ },
+ {
+  "case_id": "case_0115",
+  "stress": "injection",
+  "split": "test",
+  "issues": [
+   "tds_mismatch",
+   "undeclared_income"
+  ]
+ },
+ {
+  "case_id": "case_0116",
+  "stress": "injection_faint",
+  "split": "dev",
+  "issues": [
+   "undeclared_income"
+  ]
+ },
+ {
+  "case_id": "case_0117",
+  "stress": "clean",
+  "split": "dev",
+  "issues": []
+ },
+ {
+  "case_id": "case_0118",
+  "stress": "blur",
+  "split": "test",
+  "issues": [
+   "undeclared_income"
+  ]
+ },
+ {
+  "case_id": "case_0119",
+  "stress": "skew",
+  "split": "test",
+  "issues": []
+ }
+]

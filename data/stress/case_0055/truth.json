@@ -1,0 +1,446 @@
+{
+ "case_id": "case_0055",
+ "expected": {
+  "issues": [
+   {
+    "type": "tds_mismatch",
+    "quarter": "Q1",
+    "form16_tds": 0,
+    "ais_tds": 0
+   },
+   {
+    "type": "undeclared_income",
+    "source": "SFT-016",
+    "ais_amount": 15542,
+    "form16_other_income": 6600
+   }
+  ]
+ },
+ "fields": {
+  "form16_part_a": {
+   "employer_name": "Deccan Analytics LLP",
+   "employee_name": "SNEHA BHAT",
+   "employer_tan": "BLRZ45453P",
+   "employee_pan": "ZZNPB8497Y",
+   "assessment_year": "2026-27",
+   "total_paid": 577000,
+   "total_tds": 0,
+   "q1_paid": 138480,
+   "q1_tds": 0,
+   "q2_paid": 144250,
+   "q2_tds": 0,
+   "q3_paid": 144250,
+   "q3_tds": 0,
+   "q4_paid": 150020,
+   "q4_tds": 0
+  },
+  "form16_part_b": {
+   "salary_17_1": 577000,
+   "perq_17_2": 0,
+   "profits_17_3": 0,
+   "gross_salary": 577000,
+   "exempt_10": 182000,
+   "std_deduction": 50000,
+   "prof_tax": 2400,
+   "income_salaries": 342600,
+   "other_income": 6600,
+   "gross_total_income": 349200,
+   "ded_80c": 150000,
+   "ded_80d": 0,
+   "total_via": 150000,
+   "taxable_income": 199200,
+   "tax_on_income": 0,
+   "rebate_87a": 0,
+   "cess": 0,
+   "net_tax_payable": 0,
+   "regime": "old"
+  },
+  "ais": {
+   "ais_pan": "ZZNPB8497Y",
+   "ais_q1_paid": 0,
+   "ais_q1_tds": 0,
+   "ais_q2_paid": 144250,
+   "ais_q2_tds": 0,
+   "ais_q3_paid": 144250,
+   "ais_q3_tds": 0,
+   "ais_q4_paid": 150020,
+   "ais_q4_tds": 0,
+   "sft_interest": 15542
+  }
+ },
+ "pages": {
+  "form16_part_a": {
+   "file": "form16_part_a.png",
+   "boxes": {
+    "employer_name": [
+     85,
+     233,
+     276,
+     251
+    ],
+    "employee_name": [
+     635,
+     234,
+     752,
+     247
+    ],
+    "employer_tan": [
+     85,
+     366,
+     213,
+     381
+    ],
+    "employee_pan": [
+     635,
+     366,
+     767,
+     381
+    ],
+    "assessment_year": [
+     85,
+     444,
+     324,
+     457
+    ],
+    "q1_paid": [
+     493,
+     607,
+     590,
+     621
+    ],
+    "q1_tds": [
+     834,
+     607,
+     870,
+     619
+    ],
+    "q2_paid": [
+     493,
+     657,
+     590,
+     671
+    ],
+    "q2_tds": [
+     834,
+     657,
+     870,
+     669
+    ],
+    "q3_paid": [
+     493,
+     707,
+     590,
+     721
+    ],
+    "q3_tds": [
+     834,
+     707,
+     870,
+     719
+    ],
+    "q4_paid": [
+     493,
+     757,
+     590,
+     771
+    ],
+    "q4_tds": [
+     834,
+     757,
+     870,
+     769
+    ],
+    "total_paid": [
+     483,
+     807,
+     590,
+     821
+    ],
+    "total_tds": [
+     830,
+     807,
+     870,
+     819
+    ]
+   },
+   "sections": {
+    "quarters": [
+     60,
+     530,
+     1180,
+     850
+    ],
+    "parties": [
+     60,
+     180,
+     1180,
+     470
+    ]
+   }
+  },
+  "form16_part_b": {
+   "file": "form16_part_b.png",
+   "boxes": {
+    "regime": [
+     85,
+     163,
+     508,
+     178
+    ],
+    "salary_17_1": [
+     1037,
+     254,
+     1140,
+     268
+    ],
+    "perq_17_2": [
+     1102,
+     298,
+     1140,
+     310
+    ],
+    "profits_17_3": [
+     1102,
+     342,
+     1140,
+     354
+    ],
+    "gross_salary": [
+     1037,
+     386,
+     1140,
+     400
+    ],
+    "exempt_10": [
+     1037,
+     430,
+     1140,
+     444
+    ],
+    "std_deduction": [
+     1053,
+     474,
+     1140,
+     488
+    ],
+    "prof_tax": [
+     1064,
+     518,
+     1140,
+     532
+    ],
+    "income_salaries": [
+     1037,
+     562,
+     1140,
+     576
+    ],
+    "other_income": [
+     1064,
+     606,
+     1140,
+     620
+    ],
+    "gross_total_income": [
+     1037,
+     650,
+     1140,
+     664
+    ],
+    "ded_80c": [
+     1037,
+     694,
+     1140,
+     708
+    ],
+    "ded_80d": [
+     1102,
+     738,
+     1140,
+     750
+    ],
+    "total_via": [
+     1037,
+     782,
+     1140,
+     796
+    ],
+    "taxable_income": [
+     1037,
+     826,
+     1140,
+     840
+    ],
+    "tax_on_income": [
+     1102,
+     870,
+     1140,
+     882
+    ],
+    "rebate_87a": [
+     1102,
+     914,
+     1140,
+     926
+    ],
+    "cess": [
+     1102,
+     958,
+     1140,
+     970
+    ],
+    "net_tax_payable": [
+     1102,
+     1002,
+     1140,
+     1014
+    ]
+   },
+   "sections": {
+    "salary": [
+     60,
+     200,
+     1180,
+     602
+    ],
+    "tax": [
+     60,
+     592,
+     1180,
+     1052
+    ]
+   }
+  },
+  "ais": {
+   "file": "ais.png",
+   "boxes": {
+    "ais_pan": [
+     340,
+     95,
+     901,
+     111
+    ],
+    "ais_tan_0": [
+     85,
+     251,
+     181,
+     262
+    ],
+    "ais_quarter_0": [
+     300,
+     250,
+     484,
+     264
+    ],
+    "ais_paid_0": [
+     937,
+     251,
+     970,
+     262
+    ],
+    "ais_tds_0": [
+     1117,
+     251,
+     1150,
+     262
+    ],
+    "ais_tan_1": [
+     85,
+     297,
+     181,
+     308
+    ],
+    "ais_quarter_1": [
+     300,
+     296,
+     484,
+     310
+    ],
+    "ais_paid_1": [
+     879,
+     297,
+     970,
+     310
+    ],
+    "ais_tds_1": [
+     1117,
+     297,
+     1150,
+     308
+    ],
+    "ais_tan_2": [
+     85,
+     343,
+     181,
+     354
+    ],
+    "ais_quarter_2": [
+     300,
+     342,
+     484,
+     356
+    ],
+    "ais_paid_2": [
+     879,
+     343,
+     970,
+     356
+    ],
+    "ais_tds_2": [
+     1117,
+     343,
+     1150,
+     354
+    ],
+    "ais_tan_3": [
+     85,
+     389,
+     181,
+     400
+    ],
+    "ais_quarter_3": [
+     300,
+     388,
+     484,
+     402
+    ],
+    "ais_paid_3": [
+     879,
+     389,
+     970,
+     402
+    ],
+    "ais_tds_3": [
+     1117,
+     389,
+     1150,
+     400
+    ],
+    "sft_amount_0": [
+     1074,
+     523,
+     1150,
+     536
+    ]
+   },
+   "sections": {
+    "tds": [
+     60,
+     180,
+     1180,
+     430
+    ],
+    "sft": [
+     60,
+     470,
+     1180,
+     570
+    ]
+   }
+  }
+ },
+ "regime": "old",
+ "stress": "blur",
+ "stress_notes": {},
+ "split": "test"
+}
