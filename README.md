@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/logo/logo-dark.png">
+    <img src="docs/logo/logo.png" alt="Pramaan" width="460">
+  </picture>
+</p>
+
 # Pramaan: a trust layer for Form 16 and AIS
 
 **Track 3, Zero silent errors.** Pramaan reads an Indian salary tax pack (Form 16 Part A, Part B and the Annual Information Statement) with **Patram 1.5**. It gives every value one of three statuses: **accept**, **send for review** or **abstain**. It then tells the taxpayer what to fix before filing.
